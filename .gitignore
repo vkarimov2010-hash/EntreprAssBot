@@ -1,0 +1,21 @@
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+*.egg-info/
+.eggs/
+dist/
+build/
+*.log
+.DS_Store
+.idea/
+.vscode/
+test.txt
+Промпт для Cursor_ Реализация первого этапа чат-бота _Помощник предпринимателя_.md
+postgres_backup.sql
+qdrant_backup.tar.gz
+images.tar
