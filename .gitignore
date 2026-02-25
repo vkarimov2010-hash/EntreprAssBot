@@ -19,3 +19,5 @@ test.txt
 postgres_backup.sql
 qdrant_backup.tar.gz
 images.tar
+КОММЕРЧЕСКОЕ_ПРЕДЛОЖЕНИЕ.md
+daemon.json

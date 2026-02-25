@@ -1,5 +1,6 @@
 """Application configuration from environment variables."""
 
+from urllib.parse import quote_plus
 from pydantic_settings import BaseSettings
 from functools import lru_cache
 
@@ -37,8 +38,9 @@ class Settings(BaseSettings):
 
     @property
     def database_url(self) -> str:
+        password = quote_plus(self.POSTGRES_PASSWORD)
         return (
-            f"postgresql://{self.POSTGRES_USER}:{self.POSTGRES_PASSWORD}"
+            f"postgresql://{self.POSTGRES_USER}:{password}"
             f"@{self.POSTGRES_HOST}:{self.POSTGRES_PORT}/{self.POSTGRES_DB}"
         )
 
